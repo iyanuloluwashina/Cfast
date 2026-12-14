@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  width: 100%;
+  height: 13vh;
+  background-color: red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+}
+
+.navbar_wrap {
+  width: 97%;
+  height: 95%;
+  background-color: white;
+}
+
+.navbar_logo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.navbar_logo h2 {
+  font-size: 27px;
+  font-weight: 700;
+  color: #1769d2;
+}
+
+.nigeria_flag {
+  width: 40px;
+  height: 36px;
+  display: flex;
+}
+
+.navbar_links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+}
+
+.navbar_links li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 16px;
+  color: red;
+}
+
+.navbar_links li a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* .navbar {
+  width: 100%;
+  height: 80px;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px 0 18px;
+} */
+
+/* .navbar_logo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+} */
+
+/* .navbar_logo h2 {
+  font-size: 27px;
+  font-weight: 700;
+  color: #1769d2;
+} */
+
+/* .nigeria_flag {
+  width: 40px;
+  height: 36px;
+  display: flex;
+} */
+
+/* .navbar_links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+} */
+
+/* .navbar_links li {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 16px;
+  color: #111111;
+} */
+
+/* .navbar_links li a {
+  text-decoration: none;
+  color: inherit;
+} */
+
+/* .navbar_links .active {
+  color: #0866e8;
+} */
+
+/* .navbar_actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+} */
+
+/* .account_btn {
+  width: 165px;
+  height: 57px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  border: 1px solid #bdbdbd;
+  border-radius: 10px;
+  background-color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.account_btn svg {
+  font-size: 21px;
+}
+
+.account_btn .dropdown_icon {
+  font-size: 15px;
+}
+
+.listing_btn {
+  width: 187px;
+  height: 57px;
+  border: none;
+  border-radius: 10px;
+  background-color: #1769df;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.navbar_links li a:hover {
+  color: #1769df;
+}
+
+.listing_btn:hover {
+  background-color: #0957bd;
+} */
+
+/* @media (max-width: 1024px) {
+  .navbar_links {
+    gap: 15px;
+  }
+
+  .navbar_logo {
+    gap: 10px;
+  }
+
+  .navbar_actions {
+    gap: 8px;
+  }
+
+  .account_btn {
+    width: 130px;
+  }
+
+  .listing_btn {
+    width: 140px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    height: 70px;
+  }
+
+  .navbar_links {
+    display: none;
+  }
+
+  .account_btn {
+    width: 120px;
+    height: 48px;
+  }
+
+  .listing_btn {
+    width: 130px;
+    height: 48px;
+  }
+}
+
+@media (max-width: 425px) {
+  .navbar_logo h2 {
+    font-size: 21px;
+  }
+
+  .nigeria_flag {
+    width: 30px;
+    height: 28px;
+  }
+
+  .account_btn {
+    width: 45px;
+    height: 42px;
+  }
+
+  .account_btn span,
+  .account_btn .dropdown_icon {
+    display: none;
+  }
+
+  .listing_btn {
+    width: 110px;
+    height: 42px;
+    font-size: 13px;
+  }
+} */
